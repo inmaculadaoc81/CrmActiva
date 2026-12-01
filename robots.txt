@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://implementacioncrm.com/sitemap.xml
