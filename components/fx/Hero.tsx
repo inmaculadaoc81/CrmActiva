@@ -18,7 +18,7 @@ export default function Hero() {
       <div className="fx-hero-in">
         <Reveal y={20} blur><p className="fx-insignia"><i /> Implementación de CRM HubSpot para pymes</p></Reveal>
         <Reveal y={26} blur delay={0.08}>
-          <h1 className="fx-h1">Clientes conectados, ventas organizadas y <em>un CRM que funciona</em></h1>
+          <h1 className="fx-h1">Clientes conectados, ventas organizadas y <em>un CRM HubSpot que funciona</em></h1>
         </Reveal>
         <Reveal y={22} blur delay={0.16}>
           <p className="fx-sub">Configuramos HubSpot según tu proceso comercial, pasamos tus datos sin desorden y acompañamos a tu equipo hasta que lo usa cada día.</p>
