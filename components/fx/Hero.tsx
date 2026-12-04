@@ -23,7 +23,7 @@ function Fondo() {
 
 type Dato = { Icono: typeof Phone; t: string; h?: string; ancho?: boolean };
 const CONTACTO: Dato[] = [
-  { Icono: MessageCircle, t: `WhatsApp · 24 h · ${TELEFONO}`, h: WA },
+  { Icono: MessageCircle, t: "WhatsApp · 24 h · +34 696 66 05 98", h: WA },
   { Icono: Phone, t: `Atención telefónica 24 h · ${TELEFONO}`, h: "tel:+34623201011" },
   { Icono: Clock, t: "Oficina: lunes a viernes · 09:30–18:00" },
   { Icono: MapPin, t: DIRECCION, h: MAPA },

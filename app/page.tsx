@@ -8,7 +8,7 @@ import { Casos, Cierre, Cifras, Integracion, Marcas, Mitades, Pasos, Planes, Pre
 import { DIRECCION, MAPA, WA } from "@/lib/site";
 
 const DATOS = [
-  { Icono: MessageCircle, t: "WhatsApp · 24 h · +34 623 201 011", h: WA },
+  { Icono: MessageCircle, t: "WhatsApp · 24 h · +34 696 66 05 98", h: WA },
   { Icono: Phone, t: "Atención telefónica 24 h · +34 623 201 011", h: "tel:+34623201011" },
   { Icono: Clock, t: "Oficina: lunes a viernes · 09:30–18:00" },
   { Icono: MapPin, t: DIRECCION, h: MAPA },

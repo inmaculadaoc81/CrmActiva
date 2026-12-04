@@ -7,7 +7,7 @@ export const ANALYTICS_ID = "G-6TGCBJJLZ8";
 export const PRIVACIDAD = "https://kelatos.com/privacy-policy/";
 
 export const TELEFONO = "+34 623 201 011";
-export const WA = `https://api.whatsapp.com/send?phone=34623201011&text=${encodeURIComponent("Hola, CrmActiva. Quiero información sobre CRM.")}`;
+export const WA = `https://api.whatsapp.com/send?phone=34696660598&text=${encodeURIComponent("Hola, CrmActiva. Quiero información sobre CRM.")}`;
 export const DIRECCION = "C/ Joaquín María López, 26 · 28015 Madrid";
 export const MAPA = "https://maps.app.goo.gl/Lz9BfypVpAEh8Wxs5";
 
