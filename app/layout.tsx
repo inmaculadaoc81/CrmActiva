@@ -28,8 +28,8 @@ export const metadata: Metadata = {
 const FICHA = {
   "@context": "https://schema.org", "@type": "ProfessionalService", name: "CrmActiva | Implementación CRM HubSpot Pymes", url: `${SITE_URL}/`,
   description: "Implementación, configuración e integración de CRM para pymes.", telephone: "+34623201011",
-  address: { "@type": "PostalAddress", streetAddress: "Calle Joaquín María López, 26", addressLocality: "Madrid", postalCode: "28015", addressCountry: "ES" },
-  areaServed: "España", hasMap: "https://maps.app.goo.gl/Lz9BfypVpAEh8Wxs5",
+  address: { "@type": "PostalAddress", streetAddress: "Calle Blasco de Garay 63, Local 2", addressLocality: "Madrid", postalCode: "28015", addressRegion: "Madrid", addressCountry: "ES" },
+  areaServed: "España", hasMap: "https://maps.google.com/?q=Calle+Blasco+de+Garay+63+Chamberí+Madrid",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
