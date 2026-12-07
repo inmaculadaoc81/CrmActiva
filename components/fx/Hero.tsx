@@ -1,9 +1,9 @@
-// Portada: titular corto + datos de contacto a la izquierda y calendario de Cal.com en marco de cristal a la derecha.
+// Portada: titular corto + datos de contacto a la izquierda y formulario de consulta en marco de cristal a la derecha.
 // El panel del CRM (PanelCRM) pasa a ser la primera sección justo debajo (PanelSeccion).
 import { Clock, MapPin, MessageCircle, Phone } from "lucide-react";
 import { Reveal } from "@/components/anim/Reveal";
-import Reserva from "@/components/Reserva";
-import { DIRECCION, MAPA, TELEFONO, WA } from "@/lib/site";
+import FormularioPortada from "@/components/FormularioPortada";
+import { DIRECCION, MAPA, TELEFONO, WA, PRIVACIDAD } from "@/lib/site";
 import PanelCRM from "./PanelCRM";
 
 const CUADROS: [number, number][] = [[4, 3], [6, 5], [3, 8], [8, 2], [9, 7], [5, 10]];
@@ -43,7 +43,7 @@ export default function Hero() {
             </h1>
           </Reveal>
           <Reveal y={22} blur delay={0.16}>
-            <p className="hc-sub">Reserva una llamada gratuita de 30 minutos y vemos tu proceso comercial.</p>
+            <p className="hc-sub">Escríbenos o reserva una llamada gratuita de 30 minutos y vemos tu proceso comercial.</p>
           </Reveal>
           <Reveal y={22} blur delay={0.24}>
             <ul className="hc-datos">
@@ -60,7 +60,7 @@ export default function Hero() {
             </ul>
           </Reveal>
         </div>
-        <Reveal y={30} delay={0.2} className="hc-cristal"><Reserva oscuro /></Reveal>
+        <Reveal y={30} delay={0.2} className="hc-cristal"><FormularioPortada cita="#cita" privacidad={PRIVACIDAD} /></Reveal>
       </div>
     </section>
   );
