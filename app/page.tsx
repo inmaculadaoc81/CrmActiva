@@ -1,3 +1,4 @@
+import Resenas from "@/components/Resenas";
 import { Clock, MapPin, MessageCircle, Phone } from "lucide-react";
 import Reserva from "@/components/Reserva";
 import { Reveal } from "@/components/anim/Reveal";
@@ -28,6 +29,7 @@ export default function Home() {
       <Planes />
       <Integracion />
       <Casos />
+      <Resenas />
       <Sobre />
       <Preguntas />
       <Cierre />
