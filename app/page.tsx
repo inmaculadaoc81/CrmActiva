@@ -5,7 +5,7 @@ import { Reveal } from "@/components/anim/Reveal";
 import EnVista from "@/components/cr/EnVista";
 import Formulario from "@/components/cr/Formulario";
 import Hero, { PanelSeccion } from "@/components/fx/Hero";
-import { Casos, Cierre, Cifras, Integracion, Marcas, Mitades, Pasos, Planes, Preguntas, Servicios, Sobre, Titulo } from "@/components/fx/Secciones";
+import { Cierre, Cifras, Integracion, Marcas, Mitades, Pasos, Planes, Preguntas, Servicios, Sobre, Titulo } from "@/components/fx/Secciones";
 import { DIRECCION, MAPA, WA } from "@/lib/site";
 
 const DATOS = [
@@ -28,7 +28,6 @@ export default function Home() {
       <Mitades />
       <Planes />
       <Integracion />
-      <Casos />
       <Resenas />
       <Sobre />
       <Preguntas />
